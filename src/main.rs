@@ -329,6 +329,10 @@ impl Application {
                 .show_mode(modestr)
                 .borders(true)
                 .border_style(Style::default().add_modifier(Modifier::DIM))
+                // TODO Add config possiblity.
+                .border_style_focused(
+                    Style::default().fg(Color::Magenta).remove_modifier(Modifier::DIM),
+                )
                 .tab_style(Style::default().add_modifier(Modifier::DIM))
                 .tab_style_focused(Style::default().remove_modifier(Modifier::DIM))
                 .focus(focused);
